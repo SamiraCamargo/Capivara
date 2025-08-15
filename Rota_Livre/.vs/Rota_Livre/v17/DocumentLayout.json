@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rota_Livre\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C065F699-2E73-4276-8D20-AD9A7515C437}|Rota_Livre\\Rota_Livre.csproj|c:\\users\\samira\\documents\\tarefa2\\easy-portifolio\\rota_livre\\rota_livre\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C065F699-2E73-4276-8D20-AD9A7515C437}|Rota_Livre\\Rota_Livre.csproj|solutionrelative:rota_livre\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C065F699-2E73-4276-8D20-AD9A7515C437}|Rota_Livre\\Rota_Livre.csproj|c:\\users\\samira\\documents\\tarefa2\\easy-portifolio\\rota_livre\\rota_livre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C065F699-2E73-4276-8D20-AD9A7515C437}|Rota_Livre\\Rota_Livre.csproj|solutionrelative:rota_livre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rota_Livre\\Rota_Livre\\Program.cs",
+              "RelativeDocumentMoniker": "Rota_Livre\\Program.cs",
+              "ToolTip": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rota_Livre\\Rota_Livre\\Program.cs",
+              "RelativeToolTip": "Rota_Livre\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T22:27:04.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rota_Livre\\Rota_Livre\\appsettings.json",
+              "RelativeDocumentMoniker": "Rota_Livre\\appsettings.json",
+              "ToolTip": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rota_Livre\\Rota_Livre\\appsettings.json",
+              "RelativeToolTip": "Rota_Livre\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-21T15:43:15.834Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

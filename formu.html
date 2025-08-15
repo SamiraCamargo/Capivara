@@ -1,0 +1,203 @@
+<style>
+    .formulario-pedido {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 40px auto;
+    max-width: 800px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: 2px solid #FFE4C4;
+}
+
+.titulo-form {
+    font-family: 'Pacifico', cursive;
+    color: #5D4037;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.titulo-form::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(to right, #FF6F61, #FFD166);
+    margin: 15px auto;
+    border-radius: 2px;
+}
+
+.form-pizzaria {
+    display: grid;
+    gap: 25px;
+}
+
+.grupo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.grupo-form label {
+    font-weight: bold;
+    color: #5D4037;
+    font-size: 1.1rem;
+}
+
+.grupo-form input[type="text"],
+.grupo-form input[type="tel"],
+.grupo-form select,
+.grupo-form textarea {
+    padding: 12px 15px;
+    border: 2px solid #FFE4C4;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.grupo-form input:focus,
+.grupo-form select:focus,
+.grupo-form textarea:focus {
+    border-color: #FF6F61;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 111, 97, 0.2);
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"],
+.checkbox-group input[type="checkbox"] {
+    accent-color: #FF6F61;
+    width: 18px;
+    height: 18px;
+}
+
+.botao-enviar {
+    background-color: #FF6F61;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    margin-top: 20px;
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.botao-enviar:hover {
+    background-color: #E65A50;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(230, 90, 80, 0.4);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .formulario-pedido {
+        padding: 20px;
+    }
+    
+    .radio-group,
+    .checkbox-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+</style>
+
+
+
+
+<section class="formulario-pedido">
+    <h2 class="titulo-form">🦝 Faça Seu Pedido 🍕</h2>
+    
+    <form class="form-pizzaria">
+        <!-- Dados Pessoais -->
+        <div class="grupo-form">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" placeholder="Ex: João da Silva" required>
+        </div>
+        
+        <div class="grupo-form">
+            <label for="telefone">WhatsApp:</label>
+            <input type="tel" id="telefone" placeholder="(11) 98765-4321" required>
+        </div>
+        
+        <!-- Seleção de Pizzas -->
+        <div class="grupo-form">
+            <label>Escolha sua Pizza:</label>
+            <select id="sabor-pizza" required>
+                <option value="" disabled selected>Selecione...</option>
+                <option value="margherita">Margherita</option>
+                <option value="calabresa">Calabresa</option>
+                <option value="capivara">Capivara Especial</option>
+                <option value="quatro-queijos">Quatro Queijos</option>
+            </select>
+        </div>
+        
+        <!-- Tamanho -->
+        <div class="grupo-form">
+            <label>Tamanho:</label>
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="tamanho" value="pequena" checked>
+                    <span>Pequena (4 fatias)</span>
+                </label>
+                <label>
+                    <input type="radio" name="tamanho" value="media">
+                    <span>Média (6 fatias)</span>
+                </label>
+                <label>
+                    <input type="radio" name="tamanho" value="grande">
+                    <span>Grande (8 fatias)</span>
+                </label>
+            </div>
+        </div>
+        
+        <!-- Adicionais -->
+        <div class="grupo-form">
+            <label>Adicionais:</label>
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" name="adicionais" value="borda-recheada">
+                    <span>Borda Recheada (+R$ 8,00)</span>
+                </label>
+                <label>
+                    <input type="checkbox" name="adicionais" value="extra-queijo">
+                    <span>Extra Queijo (+R$ 5,00)</span>
+                </label>
+            </div>
+        </div>
+        
+        <!-- Observações -->
+        <div class="grupo-form">
+            <label for="observacoes">Observações:</label>
+            <textarea id="observacoes" placeholder="Sem cebola, ponto da massa, etc."></textarea>
+        </div>
+        
+        <a href="index.html" class="botao-enviar">Finalizar Pedido 🦝</a>
+    </form>
+
+
+</section>

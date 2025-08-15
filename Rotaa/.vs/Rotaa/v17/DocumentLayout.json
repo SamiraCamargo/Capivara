@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rotaa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{529D7A99-5954-4D80-8B1E-336CDF8A83FF}|Rotaa\\Rotaa.csproj|c:\\users\\samira\\documents\\tarefa2\\easy-portifolio\\rotaa\\rotaa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{529D7A99-5954-4D80-8B1E-336CDF8A83FF}|Rotaa\\Rotaa.csproj|solutionrelative:rotaa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{529D7A99-5954-4D80-8B1E-336CDF8A83FF}|Rotaa\\Rotaa.csproj|c:\\users\\samira\\documents\\tarefa2\\easy-portifolio\\rotaa\\rotaa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{529D7A99-5954-4D80-8B1E-336CDF8A83FF}|Rotaa\\Rotaa.csproj|solutionrelative:rotaa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rotaa\\Rotaa\\appsettings.json",
+              "RelativeDocumentMoniker": "Rotaa\\appsettings.json",
+              "ToolTip": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rotaa\\Rotaa\\appsettings.json",
+              "RelativeToolTip": "Rotaa\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-27T11:33:33.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rotaa\\Rotaa\\Program.cs",
+              "RelativeDocumentMoniker": "Rotaa\\Program.cs",
+              "ToolTip": "C:\\Users\\Samira\\Documents\\Tarefa2\\easy-portifolio\\Rotaa\\Rotaa\\Program.cs",
+              "RelativeToolTip": "Rotaa\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T15:20:29.251Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
